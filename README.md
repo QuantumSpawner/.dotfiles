@@ -6,9 +6,6 @@
 
 For Unix-like systems, setup the dot files and the development environment using dedicated [dev-playbook](https://github.com/QuantumSpawner/dev-playbook).
 
-> [!NOTE]
-> The playbook is private.
-
 ### Windows
 
 1. Install `git` using `winget` by:

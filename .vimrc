@@ -12,6 +12,12 @@ set ignorecase
 set smartcase
 
 " system
-set clipboard=unnamedplus
-set mouse=a
+"" copy to system clip board, X11 uses unnamedplus while mac os only supports
+"" unnamed
+if has('unnamedplus')
+  set clipboard=unnamedplus
+elseif has('clipboard')
+  set clipboard=unnamed
+endif
 
+set mouse=a
