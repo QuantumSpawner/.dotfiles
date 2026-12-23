@@ -4,3 +4,4 @@ name = quantumspawner
 
 [core]
 editor = vim
+autocrlf = input
