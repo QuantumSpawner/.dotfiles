@@ -47,7 +47,7 @@ clipboard_copy_command() {
     elif command_exists "wl-copy"; then # wl-clipboard: Wayland clipboard utilities
         echo "wl-copy"
     elif command_exists "xsel"; then
-        echo "xsel -i --"$(yank_selection)
+        echo "xsel -i --$(yank_selection)"
     elif command_exists "xclip"; then
         echo "xclip -selection $(yank_selection)"
     elif command_exists "putclip"; then # cygwin clipboard command
